@@ -10,6 +10,7 @@ dependencies = [
 
 [project.scripts]
 htb-methodology-mcp = "htb_methodology_mcp.server:main"
+htb-methodology-install = "htb_methodology_mcp.install:main"
 
 [build-system]
 requires = ["hatchling"]
