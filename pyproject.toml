@@ -1,0 +1,23 @@
+[project]
+name = "htb-methodology-mcp"
+version = "1.0.0"
+description = "MCP server: search 2,179 generalized Hack The Box technique cards (methodology, not answers)."
+requires-python = ">=3.10"
+dependencies = [
+    "fastembed>=0.9,<0.10",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+htb-methodology-mcp = "htb_methodology_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["htb_methodology_mcp"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"htb_methodology_mcp/cards.json" = "htb_methodology_mcp/cards.json"
+"htb_methodology_mcp/vectors.npy" = "htb_methodology_mcp/vectors.npy"
